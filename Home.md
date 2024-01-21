@@ -1,2 +1,1 @@
-[https://drive.google.com/file/d/1Zi1-z8h2fvM02TXD8xzed8QMKUr1qxKi/view?usp=sharing](EMPLOYEE-MANAGEMENT-SYSTEM)![EMPLOYEE-MANAGEMENT-SYSTEM]
-Welcome to the employee-management-nest wiki!
+![pexels-photomix-company-518244](https://github.com/BalramAgnihotri123/employee-management-nest/assets/100063822/4da042e5-e4e5-4e37-84d1-3ea48202b7dc)
